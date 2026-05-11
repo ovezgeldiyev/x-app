@@ -1,0 +1,133 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.button {
+  font-family: var(--kanit-font);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  text-transform: uppercase;
+  color: #f4f3ff;
+  text-align: center;
+  justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  position: relative;
+  @include transition;
+  min-width: 240px;
+  &:hover {
+    opacity: 0.8;
+  }
+  &::before {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    content: "";
+    border-radius: 5px;
+    background: linear-gradient(90deg, #06fff5 0%, #961dff 100%);
+    transition: 0.3s ease;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+  }
+  &::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    content: "";
+    border-radius: 5px;
+    background: linear-gradient(270deg, #3b0569 0%, #035855 100%);
+    transition: 0.3s ease;
+    pointer-events: none;
+  }
+  &.primary {
+    border-radius: 5px;
+    color: #fff;
+    &:hover {
+      opacity: 1;
+      &::before {
+        opacity: 1;
+      }
+      span {
+        background: transparent;
+      }
+    }
+    &:active {
+      &::after {
+        background: linear-gradient(270deg, #2b044d 0%, #01403d 100%);
+      }
+    }
+  }
+  &.secondary {
+    &:hover {
+      opacity: 1;
+      &::before {
+        opacity: 1;
+      }
+      span {
+        background: transparent;
+      }
+    }
+    &:active {
+      &::after {
+        background: linear-gradient(270deg, #2b044d 0%, #01403d 100%);
+      }
+    }
+    &::after {
+      background: linear-gradient(270deg, #3b0569 0%, #035855 100%);
+    }
+    span {
+      background: linear-gradient(270deg, #53108d 0%, #0d8883 100%);
+    }
+  }
+  &.left {
+    svg {
+      margin: 0 10px 0 0;
+    }
+  }
+  &.disabled {
+    opacity: .3;
+    pointer-events: none;
+  }
+  span {
+    position: relative;
+    z-index: 2;
+    padding: 18px 30px;
+    width: 100%;
+    justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    background: #18182f;
+    border-radius: 5px;
+    transition: 0.3s ease;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+    position: relative;
+    z-index: 2;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .button {
+
+  }
+}
+// 400px
+@include xxxsm-xxsm {
+  h3 {
+    font-size: 30px;
+  }
+  .button {
+    font-size: 16px;
+    min-width: 200px;
+    span {
+      padding: 14px 20px;
+    }
+  }
+}

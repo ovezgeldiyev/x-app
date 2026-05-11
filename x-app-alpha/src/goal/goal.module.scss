@@ -1,0 +1,50 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.goal {
+  padding: 50px 0;
+  overflow: hidden;
+  &__inner {
+    &-content {
+      max-width: 650px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    &-text {
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 2;
+      &:last-child {
+        margin: 0;
+      }
+      p {
+        width: 100%;
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 140%;
+        font-family: var(--kanit-font);
+        color: #f4f3ff;
+        b {
+          font-weight: 700;
+        }
+        a {
+          text-decoration: underline;
+          color: #f4f3ff;
+          &:hover {
+            opacity: 1;
+            color: #5ac6c2;
+          }
+        }
+      }
+    }
+    &-post {
+      width: 100%;
+      max-width: 486px;
+      margin: 0 auto 30px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+  }
+}

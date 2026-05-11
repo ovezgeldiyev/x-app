@@ -1,0 +1,159 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+h1 {
+  &.sm {
+    font-size: 80px;
+    line-height: 120%;
+    font-weight: 700;
+    display: inline-block;
+    font-family: var(--title-font);
+    text-transform: uppercase;
+    background: linear-gradient(270deg, #c98bff 0%, #aecdfd 57%, #99fffb 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+  }
+}
+h3 {
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 120%;
+  font-family: var(--kanit-font);
+}
+h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+}
+h5 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+}
+h6 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+}
+p {
+  &.sm {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 140%;
+  }
+  &.ex {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+  }
+}
+.slick {
+  &-track {
+    display: flex !important;
+  }
+  &-slide {
+    height: unset !important;
+  }
+}
+.main {
+  padding-top: 202.25px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  &__row {
+    width: 100%;
+    display: flex;
+    max-width: 1247px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  &__layout {
+    width: calc(100% - 235px);
+    position: relative;
+    min-height: 700px;
+  }
+}
+// 1500px
+@include xxxxlg-xxxxxlg {
+  .main {
+    padding-top: 184.97px;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  .main {
+    padding-top: 167px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .main {
+    padding-top: 147.3px;
+
+    &__row {
+      padding: 0;
+    }
+    &__layout {
+      width: calc(100% - 200px);
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .auto__container {
+    &.uniq {
+      position: static;
+      padding: 0;
+      max-width: unset;
+    }
+  }
+  .main {
+    padding-top: 116.81px;
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  .main {
+    &__layout {
+      width: 100%;
+      max-width: unset;
+      min-height: unset;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .auto__container {
+    &.ex {
+      padding: 0 10px;
+    }
+  }
+  .main {
+    padding-top: 124.3px;
+  }
+}
+// 400px
+@include xxxsm-xxsm {
+  body {
+    font-size: 14px;
+  }
+  h3 {
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

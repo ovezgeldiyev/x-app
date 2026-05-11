@@ -1,0 +1,117 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+}
+h5 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+}
+h6 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+}
+p {
+  &.sm {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 140%;
+  }
+  &.ex {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+  }
+}
+.slick {
+  &-track {
+    display: flex !important;
+  }
+  &-slide {
+    height: unset !important;
+  }
+}
+.main {
+  overflow: hidden;
+  padding-top: 99px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  &__row {
+    width: 100%;
+    display: flex;
+    max-width: 1247px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  &__layout {
+    width: calc(100% - 235px);
+    position: relative;
+    min-height: 700px;
+  }
+}
+// 1460px
+@include xxxxlg-xxxxxlg {
+  .auto__container {
+    max-width: 1220px;
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .main {
+    padding-top: 92px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  .main {
+    &__row {
+      padding: 0;
+    }
+    &__layout {
+      width: calc(100% - 200px);
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .main {
+    padding-top: 70px;
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  .main {
+    &__layout {
+      width: 100%;
+      max-width: unset;
+      min-height: unset;
+    }
+  }
+}
+// 400px
+@include xxxsm-xxsm {
+  body {
+    font-size: 14px;
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
